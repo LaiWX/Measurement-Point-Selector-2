@@ -1,0 +1,10 @@
+# Python cache
+**/__pycache__/
+
+# Nuitka
+build/
+
+# Pyinstaller
+*.build
+*.dist
+*.onefile-build
